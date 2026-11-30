@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/outlets";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/outlets`;
 
 // Fetch outlet details from Express backend
 export const getOutlets = async () => {

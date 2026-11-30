@@ -1,7 +1,7 @@
 
 import { menuImages } from "../data.js";
 
-const API_URL = "http://localhost:5000/api/menu";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/menu`;
 
 // Fetch menu items from Express backend
 export const getMenuItems = async () => {
