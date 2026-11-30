@@ -1,0 +1,55 @@
+/* Outlets page */
+
+.subtext {
+  max-width:340px;
+  font-size:12px;
+  line-height:1.8;
+  color:var(--muted);
+}
+.outletcards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.outletcards article {
+  background:white;
+  border:1px solid var(--line);
+  padding:23px;
+  border-radius:7px;
+}
+.outnum {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font:700 28px 'Playfair Display';
+  color:#d8c6b5;
+  margin-bottom:20px;
+}
+.outnum svg {
+  color:var(--red);
+  width:20px;
+}
+.outletcards h3 {
+  font:700 21px 'Playfair Display';
+  margin:10px 0;
+}
+.outletcards p,.details {
+  font-size:10px;
+  color:var(--muted);
+  line-height:1.7;
+}
+.details {
+  border-top:1px solid var(--line);
+  padding-top:12px;
+  margin:13px 0;
+}
+.details span {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  margin:8px 0;
+}
+.details svg {
+  width:14px;
+}
+
